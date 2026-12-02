@@ -7,10 +7,10 @@
     <style>
         /* ==========================================================================
            GLOBAL RESET & STRICT DESIGN CONSTRAINTS
-           - Zero rounded edges (border-radius: 0 everywhere)
-           - Arial font exclusively
-           - 100% lowercase text across the entire page
-           - Strict monochrome grayscale palette & linear gray gradients
+- Zero rounded edges (border-radius: 0 everywhere)
+- Arial font exclusively
+- 100% lowercase text across the entire page
+- Strict monochrome grayscale palette & linear gray gradients
            ========================================================================== */
         *, *::before, *::after {
             box-sizing: border-box;
@@ -210,6 +210,22 @@
             }
         }
     </style>
+    <script>
+        function handleCoverError(img) {
+            const fallbacks = [
+                img.dataset.localPng,
+                img.dataset.localJpg,
+                img.dataset.placeholder
+            ];
+            const step = Number(img.dataset.step || 0);
+            if (step < fallbacks.length) {
+                img.dataset.step = step + 1;
+                img.src = fallbacks[step];
+            } else {
+                img.onerror = null;
+            }
+        }
+    </script>
 </head>
 <body>
 
@@ -230,7 +246,14 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">01</span>
-                    <img src="artworks-dQTvGoM9RjKHzM9l-QncyoA-t500x500.jpg" alt="copy n paste (instrumental) cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=01'">
+                    <img
+                        src="https://i1.sndcdn.com/artworks-dQTvGoM9RjKHzM9l-QncyoA-t500x500.jpg"
+                        data-local-png="artworks-dQTvGoM9RjKHzM9l-QncyoA-t500x500.png"
+                        data-local-jpg="artworks-dQTvGoM9RjKHzM9l-QncyoA-t500x500.jpg"
+                        data-placeholder="https://placehold.co/500x500/262626/b3b3b3?text=01"
+                        alt="copy n paste (instrumental) cover art"
+                        onerror="handleCoverError(this)"
+                    >
                 </div>
                 <div class="album-info">
                     <div>
@@ -248,7 +271,14 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">02</span>
-                    <img src="artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.jpg" alt="pizza and cats cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=02'">
+                    <img
+                        src="https://i1.sndcdn.com/artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.jpg"
+                        data-local-png="artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.png"
+                        data-local-jpg="artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.jpg"
+                        data-placeholder="https://placehold.co/500x500/262626/b3b3b3?text=02"
+                        alt="pizza and cats cover art"
+                        onerror="handleCoverError(this)"
+                    >
                 </div>
                 <div class="album-info">
                     <div>
@@ -266,7 +296,14 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">03</span>
-                    <img src="artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.jpg" alt="nobody move!!! cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=03'">
+                    <img
+                        src="https://i1.sndcdn.com/artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.jpg"
+                        data-local-png="artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.png"
+                        data-local-jpg="artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.jpg"
+                        data-placeholder="https://placehold.co/500x500/262626/b3b3b3?text=03"
+                        alt="nobody move!!! cover art"
+                        onerror="handleCoverError(this)"
+                    >
                 </div>
                 <div class="album-info">
                     <div>
@@ -284,7 +321,14 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">04</span>
-                    <img src="artworks-4jqYyWXFlOqH3JsZ-d1FwzQ-t500x500.jpg" alt="short lived cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=04'">
+                    <img
+                        src="https://i1.sndcdn.com/artworks-4jqYyWXFlOqH3JsZ-d1FwzQ-t500x500.jpg"
+                        data-local-png="artworks-4jqYyWXFlOqH3JsZ-d1FwzQ-t500x500.png"
+                        data-local-jpg="artworks-4jqYyWXFlOqH3JsZ-d1FwzQ-t500x500.jpg"
+                        data-placeholder="https://placehold.co/500x500/262626/b3b3b3?text=04"
+                        alt="short lived cover art"
+                        onerror="handleCoverError(this)"
+                    >
                 </div>
                 <div class="album-info">
                     <div>
@@ -302,7 +346,14 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">05</span>
-                    <img src="artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.jpg" alt="straight edge cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=05'">
+                    <img
+                        src="https://i1.sndcdn.com/artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.jpg"
+                        data-local-png="artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.png"
+                        data-local-jpg="artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.jpg"
+                        data-placeholder="https://placehold.co/500x500/262626/b3b3b3?text=05"
+                        alt="straight edge cover art"
+                        onerror="handleCoverError(this)"
+                    >
                 </div>
                 <div class="album-info">
                     <div>
@@ -320,100 +371,4 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">06</span>
-                    <img src="artworks-7SuiXOHKn55sBRYL-yWzfQw-t500x500.jpg" alt="mantis cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=06'">
-                </div>
-                <div class="album-info">
-                    <div>
-                        <h2 class="album-title">mantis</h2>
-                        <p class="album-date">ep · 2026 · posted 5 months ago</p>
-                    </div>
-                    <div class="sc-embed-wrapper">
-                        <!-- insert soundcloud embed src url below -->
-                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_06&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
-                    </div>
-                </div>
-            </article>
-
-            <!-- album 07 -->
-            <article class="album-card">
-                <div class="cover-container">
-                    <span class="catalog-tag">07</span>
-                    <img src="artworks-oGJoUwkV8UwPe3Xp-UQq1GQ-t500x500.jpg" alt="stack ya chedder cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=07'">
-                </div>
-                <div class="album-info">
-                    <div>
-                        <h2 class="album-title">stack ya chedder</h2>
-                        <p class="album-date">album · posted 3 months ago</p>
-                    </div>
-                    <div class="sc-embed-wrapper">
-                        <!-- insert soundcloud embed src url below -->
-                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_07&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
-                    </div>
-                </div>
-            </article>
-
-            <!-- album 08 -->
-            <article class="album-card">
-                <div class="cover-container">
-                    <span class="catalog-tag">08</span>
-                    <img src="artworks-fdKRf2Rc3xYbK58e-ZXXZlw-t500x500.jpg" alt="only you know cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=08'">
-                </div>
-                <div class="album-info">
-                    <div>
-                        <h2 class="album-title">only you know</h2>
-                        <p class="album-date">album · posted 2 months ago</p>
-                    </div>
-                    <div class="sc-embed-wrapper">
-                        <!-- insert soundcloud embed src url below -->
-                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_08&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
-                    </div>
-                </div>
-            </article>
-
-            <!-- album 09 -->
-            <article class="album-card">
-                <div class="cover-container">
-                    <span class="catalog-tag">09</span>
-                    <img src="artworks-RYRIKcyvjUtNIbV1-d8kb6g-t500x500.jpg" alt="dont listen cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=09'">
-                </div>
-                <div class="album-info">
-                    <div>
-                        <h2 class="album-title">dont listen</h2>
-                        <p class="album-date">album · 2026 · posted 2 months ago</p>
-                    </div>
-                    <div class="sc-embed-wrapper">
-                        <!-- insert soundcloud embed src url below -->
-                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_09&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
-                    </div>
-                </div>
-            </article>
-
-            <!-- album 10 (newest) -->
-            <article class="album-card">
-                <div class="cover-container">
-                    <span class="catalog-tag">10</span>
-                    <img src="artworks-U0b4eKIn9aplraE3-6huNrw-t500x500.jpg" alt="rabbit, meet the snow cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=10'">
-                </div>
-                <div class="album-info">
-                    <div>
-                        <h2 class="album-title">rabbit, meet the snow</h2>
-                        <p class="album-date">album · 2026 · posted 5 days ago</p>
-                    </div>
-                    <div class="sc-embed-wrapper">
-                        <!-- insert soundcloud embed src url below -->
-                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_10&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
-                    </div>
-                </div>
-            </article>
-
-        </main>
-
-        <!-- footer -->
-        <footer class="site-footer">
-            <span>&copy; eveningplans</span>
-            <span>all releases archived</span>
-        </footer>
-    </div>
-
-</body>
-</html>
+                    <img
