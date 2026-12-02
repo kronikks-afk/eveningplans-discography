@@ -5,7 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>eveningplans — discography</title>
     <style>
-        /* global reset: zero rounded corners, arial font, strict lowercase */
+        /* ==========================================================================
+           GLOBAL RESET & STRICT DESIGN CONSTRAINTS
+           - Zero rounded edges (border-radius: 0 everywhere)
+           - Arial font exclusively
+           - 100% lowercase text across the entire page
+           - Strict monochrome grayscale palette & linear gray gradients
+           ========================================================================== */
         *, *::before, *::after {
             box-sizing: border-box;
             border-radius: 0 !important;
@@ -24,12 +30,18 @@
             overflow-x: hidden;
         }
 
+        /* ==========================================================================
+           LAYOUT CONTAINER
+           ========================================================================== */
         .page-wrapper {
             max-width: 1200px;
             margin: 0 auto;
             padding: 32px 20px 64px 20px;
         }
 
+        /* ==========================================================================
+           HEADER / ARTIST BANNER
+           ========================================================================== */
         .artist-header {
             background: #1c1c1c;
             border: 1px solid #555555;
@@ -58,15 +70,21 @@
             padding-top: 12px;
             font-size: 0.875rem;
             color: #b0b0b0;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.06em;
         }
 
+        /* ==========================================================================
+           CHRONOLOGICAL DISCOGRAPHY GRID (OLDEST TO NEWEST)
+           ========================================================================== */
         .discography-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 24px;
         }
 
+        /* ==========================================================================
+           ALBUM CARD
+           ========================================================================== */
         .album-card {
             display: flex;
             flex-direction: column;
@@ -80,7 +98,7 @@
             border-color: #999999;
         }
 
-        /* square 1:1 cover wrapper with sharp 90-degree corners */
+        /* Square 1:1 Cover Wrapper with Sharp 90-Degree Corners */
         .cover-container {
             position: relative;
             width: 100%;
@@ -102,7 +120,7 @@
             filter: contrast(1.06);
         }
 
-        /* catalog index badge */
+        /* Catalog Index Badge */
         .catalog-tag {
             position: absolute;
             top: 0;
@@ -117,7 +135,7 @@
             letter-spacing: 0.05em;
         }
 
-        /* album details & always-visible soundcloud embed area */
+        /* Album Details & Player Area */
         .album-info {
             padding: 16px;
             display: flex;
@@ -137,11 +155,11 @@
         .album-date {
             font-size: 0.8125rem;
             color: #9e9e9e;
-            letter-spacing: 0.03em;
+            letter-spacing: 0.05em;
             margin-top: 4px;
         }
 
-        /* sharp-edged monochrome soundcloud embed container (always visible) */
+        /* Always-Visible Sharp-Edged Monochrome SoundCloud Embed Container */
         .sc-embed-wrapper {
             display: block;
             width: 100%;
@@ -157,6 +175,9 @@
             filter: grayscale(100%) contrast(1.05);
         }
 
+        /* ==========================================================================
+           FOOTER
+           ========================================================================== */
         .site-footer {
             margin-top: 48px;
             padding-top: 16px;
@@ -167,9 +188,12 @@
             gap: 12px;
             font-size: 0.75rem;
             color: #888888;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.05em;
         }
 
+        /* ==========================================================================
+           MOBILE RESPONSIVE TWEAKS
+           ========================================================================== */
         @media (max-width: 600px) {
             .page-wrapper {
                 padding: 16px 12px 40px 12px;
@@ -206,15 +230,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">01</span>
-                    <img src="image_bfb6df.jpg" alt="copy n paste (instrumental) cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=01'">
+                    <img src="artworks-dQTvGoM9RjKHzM9I-QncyoA-t500x500.jpg" alt="copy n paste (instrumental) cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=01'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">copy n paste (instrumental)</h2>
-                        <p class="album-date">album · 2026 — posted 8 months ago</p>
+                        <p class="album-date">album · 2026 · posted 8 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_01&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -224,15 +248,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">02</span>
-                    <img src="image_bfb715.jpg" alt="pizza and cats cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=02'">
+                    <img src="artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.jpg" alt="pizza and cats cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=02'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">pizza and cats</h2>
-                        <p class="album-date">album — posted 7 months ago</p>
+                        <p class="album-date">album · posted 7 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_02&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -242,15 +266,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">03</span>
-                    <img src="image_bfb733.jpg" alt="nobody move!!! cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=03'">
+                    <img src="artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.jpg" alt="nobody move!!! cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=03'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">nobody move!!!</h2>
-                        <p class="album-date">album · 2026 — posted 6 months ago</p>
+                        <p class="album-date">album · 2026 · posted 6 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_03&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -260,15 +284,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">04</span>
-                    <img src="image_bfb73b.jpg" alt="short lived cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=04'">
+                    <img src="artworks-4jqYyWXFIOqH3JsZ-d1FwzQ-t500x500.jpg" alt="short lived cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=04'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">short lived</h2>
-                        <p class="album-date">ep — posted 6 months ago</p>
+                        <p class="album-date">ep · posted 6 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_04&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -278,15 +302,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">05</span>
-                    <img src="image_bfb9e4.jpg" alt="straight edge cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=05'">
+                    <img src="artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.jpg" alt="straight edge cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=05'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">straight edge</h2>
-                        <p class="album-date">album — posted 5 months ago</p>
+                        <p class="album-date">album · posted 5 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_05&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -296,15 +320,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">06</span>
-                    <img src="image_bfba02.jpg" alt="mantis cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=06'">
+                    <img src="artworks-7SuiXOHKn55sBRYL-yWzfQw-t500x500.jpg" alt="mantis cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=06'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">mantis</h2>
-                        <p class="album-date">ep · 2026 — posted 5 months ago</p>
+                        <p class="album-date">ep · 2026 · posted 5 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_06&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -314,15 +338,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">07</span>
-                    <img src="image_bfba20.png" alt="stack ya chedder cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=07'">
+                    <img src="artworks-oGJoUwkV8UwPe3Xp-UQq1GQ-t500x500.jpg" alt="stack ya chedder cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=07'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">stack ya chedder</h2>
-                        <p class="album-date">album — posted 3 months ago</p>
+                        <p class="album-date">album · posted 3 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_07&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -332,15 +356,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">08</span>
-                    <img src="image_bfba40.jpg" alt="only you know cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=08'">
+                    <img src="artworks-fdKRf2Rc3xYbK58e-ZXXZIw-t500x500.jpg" alt="only you know cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=08'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">only you know</h2>
-                        <p class="album-date">album — posted 2 months ago</p>
+                        <p class="album-date">album · posted 2 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_08&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -350,15 +374,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">09</span>
-                    <img src="image_bfba5e.jpg" alt="dont listen cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=09'">
+                    <img src="artworks-RYRIKcyvjUtNIbV1-d8kb6g-t500x500.jpg" alt="dont listen cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=09'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">dont listen</h2>
-                        <p class="album-date">album · 2026 — posted 2 months ago</p>
+                        <p class="album-date">album · 2026 · posted 2 months ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_09&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
@@ -368,15 +392,15 @@
             <article class="album-card">
                 <div class="cover-container">
                     <span class="catalog-tag">10</span>
-                    <img src="image_bfba7c.jpg" alt="rabbit, meet the snow cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=10'">
+                    <img src="artworks-U0b4eKIn9apIraE3-6huNrw-t500x500.jpg" alt="rabbit, meet the snow cover art" onerror="this.src='https://placehold.co/500x500/262626/b3b3b3?text=10'">
                 </div>
                 <div class="album-info">
                     <div>
                         <h2 class="album-title">rabbit, meet the snow</h2>
-                        <p class="album-date">album · 2026 — posted 5 days ago</p>
+                        <p class="album-date">album · 2026 · posted 5 days ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <!-- paste your soundcloud embed src url below -->
+                        <!-- insert soundcloud embed src url below -->
                         <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK_ID_10&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
