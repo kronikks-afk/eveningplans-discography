@@ -7,10 +7,10 @@
     <style>
         /* ==========================================================================
            GLOBAL RESET & STRICT DESIGN CONSTRAINTS
-           - Zero rounded edges (border-radius: 0 everywhere)
-           - Arial font exclusively
-           - 100% lowercase text across the entire page
-           - Strict monochrome grayscale palette & linear gray gradients
+- Zero rounded edges (border-radius: 0 everywhere)
+- Arial font exclusively
+- 100% lowercase text across the entire page
+- Strict monochrome grayscale palette (flat solid colors)
            ========================================================================== */
         *, *::before, *::after {
             box-sizing: border-box;
@@ -24,7 +24,7 @@
         html, body {
             min-height: 100vh;
             width: 100%;
-            background: linear-gradient(180deg, #111111 0%, #242424 50%, #141414 100%);
+            background: #141414;
             color: #e5e5e5;
             line-height: 1.4;
             overflow-x: hidden;
@@ -88,13 +88,13 @@
         .album-card {
             display: flex;
             flex-direction: column;
-            background: linear-gradient(145deg, #222222 0%, #171717 100%);
+            background: #1c1c1c;
             border: 1px solid #4d4d4d;
             transition: background 0.15s ease, border-color 0.15s ease;
         }
 
         .album-card:hover {
-            background: linear-gradient(145deg, #2c2c2c 0%, #1e1e1e 100%);
+            background: #242424;
             border-color: #999999;
         }
 
@@ -103,7 +103,7 @@
             position: relative;
             width: 100%;
             aspect-ratio: 1 / 1;
-            background: linear-gradient(135deg, #333333 0%, #1a1a1a 100%);
+            background: #222222;
             border-bottom: 1px solid #4d4d4d;
             overflow: hidden;
         }
@@ -118,22 +118,6 @@
 
         .album-card:hover .cover-container img {
             filter: contrast(1.06);
-        }
-
-        /* Catalog Index Badge */
-        .catalog-tag {
-            position: absolute;
-            top: 0;
-            left: 0;
-            z-index: 2;
-            background: #111111;
-            color: #d4d4d4;
-            border-right: 1px solid #4d4d4d;
-            border-bottom: 1px solid #4d4d4d;
-            padding: 4px 8px;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.05em;
         }
 
         /* Album Details & Player Area */
@@ -246,7 +230,6 @@
             <!-- album 01 (oldest) -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">01</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-dQTvGoM9RjKHzM9l-QncyoA-t500x500.jpg"
                         data-local-png="artworks-dQTvGoM9RjKHzM9l-QncyoA-t500x500.png"
@@ -270,7 +253,6 @@
             <!-- album 02 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">02</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.jpg"
                         data-local-png="artworks-y5YJ9BynwElzZKDh-wVKg5Q-t500x500.png"
@@ -294,7 +276,6 @@
             <!-- album 03 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">03</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.jpg"
                         data-local-png="artworks-Ndg8QArHnSfVVdpn-6taO3A-t500x500.png"
@@ -318,7 +299,6 @@
             <!-- album 04 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">04</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-4jqYyWXFlOqH3JsZ-d1FwzQ-t500x500.jpg"
                         data-local-png="artworks-4jqYyWXFlOqH3JsZ-d1FwzQ-t500x500.png"
@@ -342,7 +322,6 @@
             <!-- album 05 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">05</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.jpg"
                         data-local-png="artworks-CzH1VfbKzbNA6yCF-y66BzQ-t500x500.png"
@@ -366,7 +345,6 @@
             <!-- album 06 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">06</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-7SuiXOHKn55sBRYL-yWzfQw-t500x500.jpg"
                         data-local-png="artworks-7SuiXOHKn55sBRYL-yWzfQw-t500x500.png"
@@ -390,7 +368,6 @@
             <!-- album 07 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">07</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-oGJoUwkV8UwPe3Xp-UQq1GQ-t500x500.jpg"
                         data-local-png="artworks-oGJoUwkV8UwPe3Xp-UQq1GQ-t500x500.png"
@@ -414,7 +391,6 @@
             <!-- album 08 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">08</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-fdKRf2Rc3xYbK58e-ZXXZlw-t500x500.jpg"
                         data-local-png="artworks-fdKRf2Rc3xYbK58e-ZXXZlw-t500x500.png"
@@ -438,7 +414,6 @@
             <!-- album 09 -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">09</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-RYRIKcyvjUtNIbV1-d8kb6g-t500x500.jpg"
                         data-local-png="artworks-RYRIKcyvjUtNIbV1-d8kb6g-t500x500.png"
@@ -462,7 +437,6 @@
             <!-- album 10 (newest) -->
             <article class="album-card">
                 <div class="cover-container">
-                    <span class="catalog-tag">10</span>
                     <img
                         src="https://i1.sndcdn.com/artworks-U0b4eKIn9aplraE3-6huNrw-t500x500.jpg"
                         data-local-png="artworks-U0b4eKIn9aplraE3-6huNrw-t500x500.png"
@@ -478,7 +452,7 @@
                         <p class="album-date">album · 2026 · posted 5 days ago</p>
                     </div>
                     <div class="sc-embed-wrapper">
-                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/evening-590458419/sets/rabbit-meet-the-snow&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
+                        <iframe scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eveningplans-music/sets/rabbit-meet-the-snow-1&color=%23333333&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
                     </div>
                 </div>
             </article>
